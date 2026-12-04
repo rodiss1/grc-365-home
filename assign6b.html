@@ -3,13 +3,64 @@
 <head>
 <meta charset="UTF-8">
 <title>Photo Grid</title>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
 <style>
+    @font-face {
+        font-family: Recoleta;
+        src: url("Recoleta.otf");
+    }
+    body {
+        background: whitesmoke;
+    }
+
+    nav {
+        width: 928px;
+        margin: 0 auto;
+        padding: 16px 0;
+        text-align: center;
+        font-family: sans-serif;
+        font-size: 11pt;
+    }
+
+    nav a {
+        color: #333;
+        text-decoration: none;
+        margin: 0 16px;
+        padding: 4px 0;
+    }
+
+    nav a:hover {
+        border-bottom: 1px solid #9b8bc4;
+    }
+
+    #page {
+        width: 928px;
+        background: white;
+        margin: 0 auto;
+        padding: 48px;
+        border: 1px solid darkgray;
+        box-shadow: 2px 3px 6px darkgray;
+    }
+
+    h1 {
+        font: 48pt/1.0em 'Dancing Script', cursive;
+        text-align: center;
+        text-shadow: 2px 3px 6px #9b8bc4;
+    }
+
+    p.intro {
+        font-family: Recoleta, serif;
+        font-size: 14pt;
+        line-height: 1.4em;
+        text-align: center;
+    }
+
     .photo-grid {
         display: grid;
         grid-template: 255px 576px 255px / repeat(2, 384px);
         gap: 4px;
         width: fit-content;
-        margin: 0 auto;
+        margin: 36px auto 0;
     }
 
     .photo-grid figure {
@@ -58,6 +109,16 @@
 
 <body>
 
+<nav>
+    <a href="portfolio.html">Portfolio</a>
+    <a href="coursework.html">Coursework</a>
+</nav>
+
+<div id="page">
+
+    <h1>Photo Grid</h1>
+    <p class="intro">A set of pastel-toned photos, arranged with a CSS grid layout.</p>
+
     <div class="photo-grid">
         <figure>
             <img src="pastel-sunset.jpg" alt="Abstract pastel sunset in orange and teal">
@@ -76,6 +137,8 @@
             <figcaption>Photo: <a href="https://unsplash.com/@ilkeyazgan">Ilke Yazgan</a></figcaption>
         </figure>
     </div>
+
+</div>
 
 </body>
 </html>
