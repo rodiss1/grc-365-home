@@ -1,0 +1,191 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Web Design Coursework</title>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+<style>
+    @font-face {
+        font-family: Recoleta;
+        src: url("Recoleta.otf");
+    }
+    body {
+        background: whitesmoke;
+        margin: 0;
+    }
+
+    nav {
+        width: 928px;
+        margin: 0 auto;
+        padding: 16px 0;
+        text-align: center;
+        font-family: sans-serif;
+        font-size: 11pt;
+    }
+
+    nav a {
+        color: #333;
+        text-decoration: none;
+        margin: 0 16px;
+        padding: 4px 0;
+    }
+
+    nav a:hover {
+        border-bottom: 1px solid #9b8bc4;
+    }
+
+    #page {
+        width: 928px;
+        background: white;
+        margin: 0 auto;
+        padding: 48px;
+        border: 1px solid darkgray;
+        box-shadow: 2px 3px 6px darkgray;
+        font-family: Recoleta, serif;
+    }
+
+    h1 {
+        font: 48pt/1.0em 'Dancing Script', cursive;
+        text-align: center;
+        text-shadow: 2px 3px 6px #9b8bc4;
+    }
+
+    p.intro {
+        font-size: 14pt;
+        line-height: 1.4em;
+        text-align: center;
+    }
+
+    .card-grid {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 24px;
+        margin-top: 36px;
+    }
+
+    .card {
+        width: 260px;
+        border: 1px solid darkgray;
+        border-radius: 6px;
+        box-shadow: 2px 3px 6px gray;
+        overflow: hidden;
+        text-align: center;
+    }
+
+    .card img {
+        width: 100%;
+        height: 160px;
+        object-fit: cover;
+        display: block;
+    }
+
+    .card-placeholder {
+        width: 100%;
+        height: 160px;
+        background: lavender;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 13pt;
+        color: #333;
+    }
+
+    .card-body {
+        padding: 16px;
+    }
+
+    .card h2 {
+        font-size: 14pt;
+        margin: 0 0 8px;
+    }
+
+    .card p {
+        font-size: 11pt;
+        line-height: 1.4em;
+        color: #333;
+        margin: 0 0 16px;
+    }
+
+    .card a {
+        display: inline-block;
+        padding: 6px 18px;
+        border: 1px solid dimgray;
+        border-radius: 4px;
+        background: white;
+        color: #333;
+        text-decoration: none;
+        font-size: 10.5pt;
+    }
+
+    .card a:hover {
+        background: whitesmoke;
+    }
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="portfolio.html">Portfolio</a>
+    <a href="coursework.html">Coursework</a>
+</nav>
+
+<div id="page">
+
+    <h1>Coursework</h1>
+    <p class="intro">A collection of technical projects from this semester, demonstrating animation, grid layout, data tables, and typography.</p>
+
+    <div class="card-grid">
+
+        <div class="card">
+            <img src="stillwelcome.png" alt="Trains video thumbnail">
+            <div class="card-body">
+                <h2>Trains &mdash; Motion Graphic</h2>
+                <p>A short motion graphic video, embedded with HTML5 video controls.</p>
+                <a href="TrainsVideo.html">View Page</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="pastel-sunset.jpg" alt="Photo grid thumbnail">
+            <div class="card-body">
+                <h2>Photo Grid</h2>
+                <p>Pastel-toned photos arranged with CSS Grid layout.</p>
+                <a href="assign6b.html">View Page</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-placeholder">Data Table</div>
+            <div class="card-body">
+                <h2>Data Table</h2>
+                <p>A styled table with zebra striping and a sticky header.</p>
+                <a href="table.html">View Page</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="tama66-sky-1107952_1920.jpg" alt="Type sample thumbnail">
+            <div class="card-body">
+                <h2>Type Sample</h2>
+                <p>A fable set in custom type over a photo background.</p>
+                <a href="assign8.html">View Page</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="drawing-thumb.jpg" alt="Portfolio thumbnail">
+            <div class="card-body">
+                <h2>Portfolio</h2>
+                <p>My creative work: a drawing, a menu design, and a book cover, plus a contact form.</p>
+                <a href="portfolio.html">View Page</a>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
